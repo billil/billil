@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="160" viewBox="0 0 840 160" role="img" aria-label="Hi, I'm billil">
+  <defs>
+    <linearGradient id="accent-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2F81F7"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <pattern id="dots-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#CBD5E1" opacity="0.6"/>
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="839" height="159" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <rect x="1" y="1" width="838" height="158" rx="11" fill="url(#dots-l)"/>
+  <rect x="0.5" y="0.5" width="839" height="4" rx="2" fill="url(#accent-l)"/>
+  <text x="420" y="76" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#0F172A" letter-spacing="-0.5">Hi, I'm billil</text>
+  <text x="420" y="114" text-anchor="middle" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14" fill="#475569" letter-spacing="1.2">PYTHON  ·  WEB  ·  AI AGENTS &amp; LLM</text>
+</svg>
